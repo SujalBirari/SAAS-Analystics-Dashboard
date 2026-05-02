@@ -1,0 +1,12 @@
+/* ============================================================
+   DESIGN TOKENS  –  Tailwind CSS v4 @theme block
+   These custom properties extend Tailwind's theme and are
+   picked up automatically by the @tailwindcss/browser build.
+   ============================================================ */
+
+@theme {
+    --color-brand-50:  #eef2ff;
+    --color-brand-500: #4f46e5;
+    --color-brand-600: #4338ca;
+    --font-sans: 'Inter', sans-serif;
+}
